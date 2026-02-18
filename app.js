@@ -7,6 +7,4 @@ app.use(express.json());
 
 app.use("/usuarios", require("./routes/usuarioRoutes"));
 
-app.listen(3002, () => {
-    console.log("Usuario service rodando");
-});
+module.exports = app;
