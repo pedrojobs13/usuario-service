@@ -7,6 +7,6 @@ RUN npm install
 
 COPY . .
 
-EXPOSE ${PORT}
+EXPOSE 3002
 
-CMD ["node", "src/app.js"]
+CMD ["node", "server.js"]
